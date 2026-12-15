@@ -1,20 +1,23 @@
 {
+	"credit": "Derp_gamer22",
 	"ambientocclusion": false,
 	"textures": {
-		"particle": "block/new_lever",
-		"lever": "block/new_lever"
+		"lever_base": "block/lever_base",
+		"particle": "block/cobblestone",
+		"base": "block/cobblestone",
+		"lever": "block/lever"
 	},
 	"elements": [
 		{
 			"from": [5, -0.02, 4],
 			"to": [11, 2.98, 12],
 			"faces": {
-				"north": {"uv": [0, 8, 6, 11], "texture": "#lever"},
-				"east": {"uv": [6, 8, 14, 11], "texture": "#lever"},
-				"south": {"uv": [0, 8, 6, 11], "texture": "#lever"},
-				"west": {"uv": [6, 8, 14, 11], "texture": "#lever"},
-				"up": {"uv": [0, 0, 6, 8], "texture": "#lever"},
-				"down": {"uv": [6, 0, 12, 8], "texture": "#lever", "cullface": "down"}
+				"north": {"uv": [5, 0, 11, 3], "texture": "#base"},
+				"east": {"uv": [4, 0, 12, 3], "texture": "#base"},
+				"south": {"uv": [5, 0, 11, 3], "texture": "#base"},
+				"west": {"uv": [4, 0, 12, 3], "texture": "#base"},
+				"up": {"uv": [5, 4, 11, 12], "texture": "#lever_base"},
+				"down": {"uv": [5, 4, 11, 12], "texture": "#base", "cullface": "down"}
 			}
 		},
 		{
@@ -22,11 +25,11 @@
 			"to": [9, 11, 9],
 			"rotation": {"angle": -45, "axis": "x", "origin": [8, 1, 8]},
 			"faces": {
-				"north": {"uv": [14, 0, 16, 10], "texture": "#lever"},
-				"east": {"uv": [14, 0, 16, 10], "texture": "#lever"},
-				"south": {"uv": [14, 0, 16, 10], "texture": "#lever"},
-				"west": {"uv": [14, 0, 16, 10], "texture": "#lever"},
-				"up": {"uv": [14, 0, 16, 2], "texture": "#lever"}
+				"north": {"uv": [7, 6, 9, 16], "texture": "#lever"},
+				"east": {"uv": [7, 6, 9, 16], "texture": "#lever"},
+				"south": {"uv": [7, 6, 9, 16], "texture": "#lever"},
+				"west": {"uv": [7, 6, 9, 16], "texture": "#lever"},
+				"up": {"uv": [7, 6, 9, 8], "texture": "#lever"}
 			}
 		}
 	]
